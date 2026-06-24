@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #eef4ff;
+}
+
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 16px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.card {
+  width: 300px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.error {
+  color: red;
+}
